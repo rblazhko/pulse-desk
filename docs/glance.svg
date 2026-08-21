@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="330" viewBox="0 0 1180 330" role="img" aria-labelledby="t d">
+  <title id="t">Appendix evidence panels</title>
+  <desc id="d">Four evidence panels feeding the weekly brief: product analytics funnel, payments reconciliation, engineering delivery flow, and marketing spend vs signups. These are inputs to findings, not the deliverable.</desc>
+  <rect width="1180" height="330" fill="#0A1930"/>
+
+  <text x="32" y="36" fill="#EAF0F7" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Appendix: evidence panels (feed the weekly brief)</text>
+  <text x="32" y="58" fill="#93A6C2" font-family="system-ui, sans-serif" font-size="12.5">These numbers back up findings in the brief - see the brief first. This is what the board's evidence tab looks like.</text>
+
+  <rect x="32" y="76" width="261" height="182" rx="8" fill="#122A4D" stroke="rgba(234,240,247,0.18)"/>
+  <text x="50" y="102" fill="#F2B84B" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">PRODUCT ANALYTICS</text>
+  <text x="50" y="124" fill="#EAF0F7" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">Funnel drop-off</text>
+  <rect x="50" y="140" width="180" height="10" fill="#3ECF8E" opacity="0.9"/>
+  <rect x="50" y="156" width="120" height="10" fill="#3ECF8E" opacity="0.55"/>
+  <rect x="50" y="172" width="102" height="10" fill="#a8443a"/>
+  <rect x="50" y="188" width="86" height="10" fill="#3ECF8E" opacity="0.4"/>
+  <text x="50" y="222" fill="#93A6C2" font-family="ui-monospace, monospace" font-size="11">activation 12.4% (-2.1pp)</text>
+  <text x="50" y="240" fill="#93A6C2" font-family="ui-monospace, monospace" font-size="11">hole: choose_pay_method</text>
+
+  <rect x="317" y="76" width="261" height="182" rx="8" fill="#122A4D" stroke="rgba(234,240,247,0.18)"/>
+  <text x="335" y="102" fill="#F2B84B" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">PAYMENTS API</text>
+  <text x="335" y="124" fill="#EAF0F7" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">payment_ok vs settlement</text>
+  <text x="335" y="152" fill="#93A6C2" font-family="ui-monospace, monospace" font-size="11">product payment_ok   4,812</text>
+  <text x="335" y="172" fill="#93A6C2" font-family="ui-monospace, monospace" font-size="11">payments API settled 4,899</text>
+  <text x="335" y="192" fill="#3ECF8E" font-family="ui-monospace, monospace" font-size="11">delta 1.8% - within tolerance</text>
+  <text x="335" y="222" fill="#93A6C2" font-family="ui-monospace, monospace" font-size="11">coverage: DE 71% (rate-limited)</text>
+  <text x="335" y="240" fill="#5D7290" font-family="ui-monospace, monospace" font-size="11">flag: watch (DE only)</text>
+
+  <rect x="602" y="76" width="261" height="182" rx="8" fill="#122A4D" stroke="rgba(234,240,247,0.18)"/>
+  <text x="620" y="102" fill="#F2B84B" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">ENGINEERING</text>
+  <text x="620" y="124" fill="#EAF0F7" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">PR flow, not DORA</text>
+  <text x="620" y="152" fill="#93A6C2" font-family="ui-monospace, monospace" font-size="11">throughput     18 merged</text>
+  <text x="620" y="172" fill="#93A6C2" font-family="ui-monospace, monospace" font-size="11">cycle p50      28h (+6h)</text>
+  <text x="620" y="192" fill="#93A6C2" font-family="ui-monospace, monospace" font-size="11">stale &gt;5d      4</text>
+  <text x="620" y="222" fill="#5D7290" font-family="ui-monospace, monospace" font-size="11">PR cycle time, not deploy</text>
+  <text x="620" y="240" fill="#5D7290" font-family="ui-monospace, monospace" font-size="11">lead time. No author ranking.</text>
+
+  <rect x="887" y="76" width="261" height="182" rx="8" fill="#122A4D" stroke="rgba(234,240,247,0.18)"/>
+  <text x="905" y="102" fill="#F2B84B" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">MARKETING API</text>
+  <text x="905" y="124" fill="#EAF0F7" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">spend vs attributed signups</text>
+  <text x="905" y="152" fill="#93A6C2" font-family="ui-monospace, monospace" font-size="11">spend            $18,400 (+8%)</text>
+  <text x="905" y="172" fill="#93A6C2" font-family="ui-monospace, monospace" font-size="11">attributed signups   340</text>
+  <text x="905" y="192" fill="#3ECF8E" font-family="ui-monospace, monospace" font-size="11">product onboarding   356</text>
+  <text x="905" y="222" fill="#93A6C2" font-family="ui-monospace, monospace" font-size="11">delta 4.5% - within tolerance</text>
+  <text x="905" y="240" fill="#5D7290" font-family="ui-monospace, monospace" font-size="11">last 2d provisional (attr. lag)</text>
+
+  <rect x="32" y="274" width="1116" height="38" rx="6" fill="#081527" stroke="rgba(234,240,247,0.10)"/>
+  <text x="52" y="298" fill="#5D7290" font-family="ui-monospace, monospace" font-size="11">These four panels -&gt; pulse_desk/core/brief.py -&gt; output/week_YYYY-MM-DD.md (headline + findings + next checks)</text>
+</svg>
